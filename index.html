@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Will Fitness - Achieve Your Best</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom font and base styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Dark background */
+            color: #f1f1f1;
+        }
+
+        /* Custom scrollbar for aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d0d0d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ef4444; /* Red thumb */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #dc2626;
+        }
+
+        /* Keyframe for a subtle pulsing glow on the main button */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 0 rgba(239, 68, 68, 0.7); }
+            50% { box-shadow: 0 0 15px rgba(239, 68, 68, 0.9), 0 0 30px rgba(239, 68, 68, 0.4); }
+        }
+
+        .cta-button-glow {
+            animation: pulse-glow 3s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-md shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-extrabold text-red-500 tracking-wider">
+                IRON WILL
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#classes" class="hover:text-red-500 transition duration-300">Classes</a>
+                <a href="#pricing" class="hover:text-red-500 transition duration-300">Pricing</a>
+                <a href="#trainers" class="hover:text-red-500 transition duration-300">Trainers</a>
+                <a href="#contact" class="hover:text-red-500 transition duration-300">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-100 p-2 rounded-lg hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-red-500 transition duration-150" aria-label="Toggle menu">
+                <i data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-gray-800/95 border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#classes" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600/20 hover:text-red-400 transition duration-200">Classes</a>
+                <a href="#pricing" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600/20 hover:text-red-400 transition duration-200">Pricing</a>
+                <a href="#trainers" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600/20 hover:text-red-400 transition duration-200">Trainers</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-600/20 hover:text-red-400 transition duration-200">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative bg-gray-900 h-[80vh] flex items-center justify-center overflow-hidden">
+            <!-- Background Image -->
+            <img src="https://placehold.co/1920x1080/0d0d0d/808080?text=GYM+BACKGROUND+IMAGE" alt="Fitness center with weights and equipment" class="absolute inset-0 w-full h-full object-cover opacity-30">
+            
+            <!-- Content -->
+            <div class="relative z-10 text-center max-w-4xl px-4">
+                <h1 class="text-5xl sm:text-7xl font-extrabold leading-tight tracking-tighter text-white uppercase">
+                    Unleash Your <span class="text-red-500">True Potential</span>
+                </h1>
+                <p class="mt-4 text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
+                    The place where discipline meets results. Join Iron Will Fitness and transform your body and mind.
+                </p>
+                <a href="#pricing" class="mt-8 inline-block bg-red-600 text-white text-xl font-bold py-3 px-8 rounded-xl hover:bg-red-700 transition duration-300 transform hover:scale-105 cta-button-glow">
+                    START YOUR FREE WEEK
+                </a>
+            </div>
+        </section>
+
+        <!-- Features/Why Choose Us Section -->
+        <section id="features" class="py-20 bg-gray-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 uppercase text-red-500">Why Train With Us?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature Card 1 -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-2xl transition duration-300 hover:scale-105 hover:shadow-red-500/30">
+                        <i data-lucide="dumbbell" class="w-10 h-10 text-red-500 mb-4 mx-auto md:mx-0"></i>
+                        <h3 class="text-2xl font-semibold mb-3">State-of-the-Art Equipment</h3>
+                        <p class="text-gray-400">We feature the latest in strength and cardio machines, ensuring you have the best tools for every workout.</p>
+                    </div>
+                    <!-- Feature Card 2 -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-2xl transition duration-300 hover:scale-105 hover:shadow-red-500/30">
+                        <i data-lucide="calendar" class="w-10 h-10 text-red-500 mb-4 mx-auto md:mx-0"></i>
+                        <h3 class="text-2xl font-semibold mb-3">Flexible Class Schedule</h3>
+                        <p class="text-gray-400">From early morning yoga to late-night spin, our schedule fits the busiest of lives. Check out our timetables.</p>
+                    </div>
+                    <!-- Feature Card 3 -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-2xl transition duration-300 hover:scale-105 hover:shadow-red-500/30">
+                        <i data-lucide="users" class="w-10 h-10 text-red-500 mb-4 mx-auto md:mx-0"></i>
+                        <h3 class="text-2xl font-semibold mb-3">Certified Personal Trainers</h3>
+                        <p class="text-gray-400">Our expert trainers are here to create personalized plans and motivate you to smash your fitness goals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Classes Section -->
+        <section id="classes" class="py-20 bg-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 uppercase text-red-500">Our Class Schedule</h2>
+                
+                <!-- Class Card Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Class 1: Spin -->
+                    <div class="bg-gray-700 p-6 rounded-xl shadow-lg border-t-4 border-red-500">
+                        <h4 class="text-2xl font-bold mb-2">Spin Cycle</h4>
+                        <p class="text-red-400 font-semibold mb-4">High Energy Cardio</p>
+                        <ul class="space-y-1 text-gray-300 text-sm">
+                            <li><i data-lucide="clock" class="w-4 h-4 inline mr-2 text-red-500"></i>Mon, Wed, Fri (6:00 AM)</li>
+                            <li><i data-lucide="users" class="w-4 h-4 inline mr-2 text-red-500"></i>Trainer: Alex R.</li>
+                            <li><i data-lucide="zap" class="w-4 h-4 inline mr-2 text-red-500"></i>Intensity: High</li>
+                        </ul>
+                    </div>
+                    <!-- Class 2: Yoga -->
+                    <div class="bg-gray-700 p-6 rounded-xl shadow-lg border-t-4 border-red-500">
+                        <h4 class="text-2xl font-bold mb-2">Power Yoga</h4>
+                        <p class="text-red-400 font-semibold mb-4">Flexibility & Core</p>
+                        <ul class="space-y-1 text-gray-300 text-sm">
+                            <li><i data-lucide="clock" class="w-4 h-4 inline mr-2 text-red-500"></i>Tue, Thu (7:00 PM)</li>
+                            <li><i data-lucide="users" class="w-4 h-4 inline mr-2 text-red-500"></i>Trainer: Sarah K.</li>
+                            <li><i data-lucide="zap" class="w-4 h-4 inline mr-2 text-red-500"></i>Intensity: Medium</li>
+                        </ul>
+                    </div>
+                    <!-- Class 3: Weightlifting -->
+                    <div class="bg-gray-700 p-6 rounded-xl shadow-lg border-t-4 border-red-500">
+                        <h4 class="text-2xl font-bold mb-2">Grit & Grind</h4>
+                        <p class="text-red-400 font-semibold mb-4">Advanced Strength</p>
+                        <ul class="space-y-1 text-gray-300 text-sm">
+                            <li><i data-lucide="clock" class="w-4 h-4 inline mr-2 text-red-500"></i>Every Day (11:00 AM)</li>
+                            <li><i data-lucide="users" class="w-4 h-4 inline mr-2 text-red-500"></i>Trainer: Mike B.</li>
+                            <li><i data-lucide="zap" class="w-4 h-4 inline mr-2 text-red-500"></i>Intensity: Very High</li>
+                        </ul>
+                    </div>
+                    <!-- Class 4: HIIT -->
+                    <div class="bg-gray-700 p-6 rounded-xl shadow-lg border-t-4 border-red-500">
+                        <h4 class="text-2xl font-bold mb-2">Total Body HIIT</h4>
+                        <p class="text-red-400 font-semibold mb-4">Burn & Tone</p>
+                        <ul class="space-y-1 text-gray-300 text-sm">
+                            <li><i data-lucide="clock" class="w-4 h-4 inline mr-2 text-red-500"></i>Sat (9:00 AM), Sun (10:00 AM)</li>
+                            <li><i data-lucide="users" class="w-4 h-4 inline mr-2 text-red-500"></i>Trainer: Jessica L.</li>
+                            <li><i data-lucide="zap" class="w-4 h-4 inline mr-2 text-red-500"></i>Intensity: High</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 bg-gray-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 uppercase text-red-500">Choose Your Plan</h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                    
+                    <!-- Pricing Card 1: Bronze -->
+                    <div class="bg-gray-800 rounded-xl shadow-2xl p-8 border-t-8 border-gray-500 flex flex-col transition duration-300 hover:scale-[1.02] hover:border-red-500">
+                        <h3 class="text-3xl font-extrabold mb-2 text-gray-300">Bronze</h3>
+                        <p class="text-gray-400 mb-6">Access to all machines & free weights.</p>
+                        <div class="text-5xl font-extrabold mb-4 text-red-500">
+                            $49<span class="text-xl text-gray-400 font-medium">/month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 flex-grow">
+                            <li class="flex items-center text-gray-300"><i data-lucide="check" class="w-5 h-5 text-red-500 mr-2"></i>Full Gym Access (7 days/week)</li>
+                            <li class="flex items-center text-gray-300"><i data-lucide="check" class="w-5 h-5 text-red-500 mr-2"></i>Locker Room Access</li>
+                            <li class="flex items-center text-gray-500 line-through"><i data-lucide="x" class="w-5 h-5 text-gray-500 mr-2"></i>Unlimited Classes</li>
+                            <li class="flex items-center text-gray-500 line-through"><i data-lucide="x" class="w-5 h-5 text-gray-500 mr-2"></i>Personal Training Discount</li>
+                        </ul>
+                        <button onclick="alertMessage('Bronze Plan Selected')" class="mt-auto w-full bg-gray-700 text-white font-bold py-3 rounded-lg hover:bg-red-600 transition duration-300">
+                            Select Bronze
+                        </button>
+                    </div>
+
+                    <!-- Pricing Card 2: Gold (Recommended) -->
+                    <div class="bg-red-600 rounded-xl shadow-2xl p-10 border-t-8 border-red-300 flex flex-col scale-[1.05] transition duration-300 hover:scale-[1.07] hover:shadow-red-500/50">
+                        <p class="text-xs font-bold uppercase tracking-widest text-white mb-2">Most Popular</p>
+                        <h3 class="text-4xl font-extrabold mb-2 text-white">Gold</h3>
+                        <p class="text-red-200 mb-6">Full class access and professional guidance.</p>
+                        <div class="text-6xl font-extrabold mb-4 text-white">
+                            $89<span class="text-2xl text-red-200 font-medium">/month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 flex-grow text-white">
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-white mr-2"></i>Full Gym Access (7 days/week)</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-white mr-2"></i>Locker Room Access</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-white mr-2"></i>Unlimited Classes INCLUDED</li>
+                            <li class="flex items-center"><i data-lucide="check" class="w-5 h-5 text-white mr-2"></i>1 Free PT Session</li>
+                        </ul>
+                        <button onclick="alertMessage('Gold Plan Selected - Great Choice!')" class="mt-auto w-full bg-gray-900 text-white font-bold py-3 rounded-lg hover:bg-gray-700 transition duration-300">
+                            Start Gold Membership
+                        </button>
+                    </div>
+
+                    <!-- Pricing Card 3: Platinum -->
+                    <div class="bg-gray-800 rounded-xl shadow-2xl p-8 border-t-8 border-gray-500 flex flex-col transition duration-300 hover:scale-[1.02] hover:border-red-500">
+                        <h3 class="text-3xl font-extrabold mb-2 text-gray-300">Platinum</h3>
+                        <p class="text-gray-400 mb-6">Everything included plus exclusive benefits.</p>
+                        <div class="text-5xl font-extrabold mb-4 text-red-500">
+                            $129<span class="text-xl text-gray-400 font-medium">/month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 flex-grow">
+                            <li class="flex items-center text-gray-300"><i data-lucide="check" class="w-5 h-5 text-red-500 mr-2"></i>All Gold Benefits</li>
+                            <li class="flex items-center text-gray-300"><i data-lucide="check" class="w-5 h-5 text-red-500 mr-2"></i>15% PT Discount</li>
+                            <li class="flex items-center text-gray-300"><i data-lucide="check" class="w-5 h-5 text-red-500 mr-2"></i>Access to VIP Lounge</li>
+                            <li class="flex items-center text-gray-300"><i data-lucide="check" class="w-5 h-5 text-red-500 mr-2"></i>Towel & Water Service</li>
+                        </ul>
+                        <button onclick="alertMessage('Platinum Plan Selected')" class="mt-auto w-full bg-gray-700 text-white font-bold py-3 rounded-lg hover:bg-red-600 transition duration-300">
+                            Select Platinum
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Trainer Testimonial Section (Responsive Grid) -->
+        <section id="trainers" class="py-20 bg-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 uppercase text-red-500">Meet Our Trainers</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Trainer 1 -->
+                    <div class="bg-gray-700 p-6 rounded-xl shadow-xl flex flex-col sm:flex-row items-start space-y-4 sm:space-y-0 sm:space-x-6">
+                        <img src="https://placehold.co/120x120/1f2937/fff?text=Trainer+A" alt="Trainer Alex" class="w-28 h-28 object-cover rounded-full border-4 border-red-500 flex-shrink-0">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white">Alex R.</h3>
+                            <p class="text-red-400 font-semibold mb-2">Spin & Strength Specialist</p>
+                            <p class="text-gray-300">"I specialize in high-intensity training to maximize fat burn and build lean muscle. I love pushing clients past what they thought was possible."</p>
+                            <span class="text-sm text-gray-400 block mt-2">Certifications: ACE, NASM-CPT</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Trainer 2 -->
+                    <div class="bg-gray-700 p-6 rounded-xl shadow-xl flex flex-col sm:flex-row items-start space-y-4 sm:space-y-0 sm:space-x-6">
+                        <img src="https://placehold.co/120x120/1f2937/fff?text=Trainer+B" alt="Trainer Sarah" class="w-28 h-28 object-cover rounded-full border-4 border-red-500 flex-shrink-0">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white">Sarah K.</h3>
+                            <p class="text-red-400 font-semibold mb-2">Yoga & Mobility Expert</p>
+                            <p class="text-gray-300">"My focus is on core strength, flexibility, and injury prevention. Wellness is about balancing strength and calm, both on and off the mat."</p>
+                            <span class="text-sm text-gray-400 block mt-2">Certifications: RYT-500, Precision Nutrition</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div>
+                    <h4 class="text-2xl font-extrabold text-red-500 mb-4">IRON WILL</h4>
+                    <p class="text-gray-400 text-sm">Forge your body. Fortify your mind. The city's premier fitness destination since 2018.</p>
+                </div>
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 text-white">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#classes" class="hover:text-red-500 transition duration-200">Classes</a></li>
+                        <li><a href="#pricing" class="hover:text-red-500 transition duration-200">Membership</a></li>
+                        <li><a href="#trainers" class="hover:text-red-500 transition duration-200">Our Team</a></li>
+                        <li><a href="#" class="hover:text-red-500 transition duration-200">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 text-white">Contact Us</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2 text-red-500"></i>123 Strength Ave, Metropolis</li>
+                        <li class="flex items-center"><i data-lucide="mail" class="w-4 h-4 mr-2 text-red-500"></i><a href="mailto:info@ironwill.com" class="hover:text-red-500">info@ironwill.com</a></li>
+                        <li class="flex items-center"><i data-lucide="phone" class="w-4 h-4 mr-2 text-red-500"></i>(555) 555-WILL</li>
+                    </ul>
+                </div>
+                <!-- Operating Hours -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 text-white">Hours</h4>
+                    <p class="text-gray-400">
+                        Mon - Fri: 5:00 AM - 11:00 PM<br>
+                        Sat - Sun: 7:00 AM - 9:00 PM
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-10 pt-6 border-t border-gray-700 text-center text-sm text-gray-500">
+                &copy; 2025 Iron Will Fitness. All rights reserved. Built with Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Custom Alert/Modal -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // 1. Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // 2. Hide Mobile Menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // 3. Custom Alert Function (Replaces standard alert)
+        function alertMessage(message) {
+            // Create a temporary, floating notification div
+            const notification = document.createElement('div');
+            notification.className = 'fixed top-5 left-1/2 transform -translate-x-1/2 z-50 bg-red-600 text-white px-6 py-3 rounded-xl shadow-2xl transition-opacity duration-300 opacity-0 text-lg font-semibold';
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            // Show the notification
+            setTimeout(() => {
+                notification.classList.remove('opacity-0');
+            }, 50);
+
+            // Hide and remove the notification after 3 seconds
+            setTimeout(() => {
+                notification.classList.add('opacity-0');
+                // Remove the element after transition finishes
+                notification.addEventListener('transitionend', () => {
+                    notification.remove();
+                }, { once: true });
+            }, 3000);
+        }
+
+        // Add a simple "scroll to top" button functionality (optional but good UX)
+        window.addEventListener('scroll', function() {
+            const scrollButton = document.getElementById('scroll-to-top-btn');
+            if (scrollButton) {
+                if (window.scrollY > 300) {
+                    scrollButton.classList.remove('hidden');
+                } else {
+                    scrollButton.classList.add('hidden');
+                }
+            }
+        });
+        
+        // Add a dummy scroll-to-top button element to the body
+        document.addEventListener('DOMContentLoaded', () => {
+             const buttonHtml = `
+                <button id="scroll-to-top-btn" class="hidden fixed bottom-6 right-6 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700 transition duration-300 z-50 focus:outline-none">
+                    <i data-lucide="arrow-up" class="w-6 h-6"></i>
+                </button>
+            `;
+            document.body.insertAdjacentHTML('beforeend', buttonHtml);
+            lucide.createIcons(); // Re-initialize icons for the new button
+
+            document.getElementById('scroll-to-top-btn')?.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+    </script>
+
+</body>
+</html>
